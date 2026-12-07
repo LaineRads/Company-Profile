@@ -25,29 +25,38 @@
 <section class="view" id="v-profile">
 <h2>Company Profile</h2>
 <p style="color:var(--muted)">Browse our company profile, projects and credentials. Use the left and right arrows to browse the photos one at a time.</p>
-<div class="slider" id="sl"><img id="slimg" alt="Company profile photo"></div>
+<div class="slider" id="sl"><img id="slimg" alt="Company profile photo"><button id="fs" class="fsbtn" aria-label="View photo full screen" title="Full screen">&#x26F6;</button></div>
 <div class="ctrl"><button id="prev" aria-label="Previous photo">&#8249;</button><div id="cnt"></div><button id="next" aria-label="Next photo">&#8250;</button></div>
 </section>
 
 <section class="view" id="v-about">
 <h2>About Us</h2>
-<div class="card"><p>Anglo Installations &amp; Construction Corp. (AICC) provides mechanical, electrical, plumbing and fire protection services, guided by our commitment to building a safer and stronger tomorrow.</p><p style="margin-top:10px">[Add your company story, years of experience, mission and vision here.]</p></div>
-<div class="grid"><div class="card"><h3>Our Mission</h3><p>[Add your mission]</p></div><div class="card"><h3>Our Vision</h3><p>[Add your vision]</p></div></div>
+<div class="card">
+<p>Anglo Installation &amp; Construction Corp. (AICC) is a Cebu-based construction company with over 100 highly skilled workers, committed to building a safer and stronger tomorrow. We deliver quality services to clients across Cebu and other areas in Region VII.</p>
+<div class="facts">
+<div><b>2010</b><span>Year established</span></div>
+<div><b>100+</b><span>Skilled workers</span></div>
+<div><b>Region VII</b><span>Area of service</span></div>
+</div>
+<h3 class="sub">What We Do</h3>
+<div class="tags"><span>Fire Protection Works</span><span>Plumbing &amp; Sanitation Works</span><span>Fire Alarm Systems</span><span>Civil Works</span><span>Electrical Works</span><span>Landscaping</span></div>
+</div>
+<div class="card" style="margin-top:16px"><h3>Company Roots</h3>
+<p>AICC was registered on June 10, 2010 as Anglo Installation and Construction Corporation, with construction development and plumbing services as its main line of business, backed by engineers and professionals from different fields of expertise.</p>
+<p style="margin-top:10px">We began as a transportation hauling company, earning the trust of clients such as Living Rock and private housing renovation projects. Competing in this line of work was not easy, but guided by faith and the strong determination of our Founder to keep improving and give our best, we stayed committed to our vision.</p></div>
+<div class="card" style="margin-top:16px"><h3>Our Work</h3>
+<p>We believe that talent opens the door to capability, and that every member of our team holds a key to our success. By relying on skilled and technical personnel, we consistently deliver quality service on every project.</p></div>
+<div class="grid"><div class="card"><h3>Our Vision</h3><p>To be a trusted construction partner across Region VII, building a safer and stronger tomorrow through skilled people and quality service.</p></div>
+<div class="card"><h3>Our Mission</h3><p>To provide quality service to our customers and contribute to economic growth by creating opportunities for qualified workers and services in the countryside. To provide stable jobs and encourage small workers to venture into business, helping boost economic activity in the areas we serve.</p></div></div>
 </section>
 
 <section class="view" id="v-contact">
 <h2>Contact Us</h2>
 <div class="card"><dl>
 <dt>Address</dt><dd>Ground Flr. Unit 1, NGB bldng., General Echavez St., Lorega, Cebu City Philippines 6000</dd>
-<dt>Phone</dt><dd>+63 969 335 2757</dd>
-<dt>Phone</dt><dd>+63 917 637 7655</dd>
-<dt>Phone</dt><dd>(032) 288 70684</dd>
-<dt>Email</dt><dd>anglo.gilbero@yahoo.com</dd>
-<dt>Email</dt><dd>anglo.install.cons@gmail.com</dd>
+<dt>Phone</dt><dd>+63 969 335 2757<br>+63 917 637 7655<br>(032) 288 70684</dd>
+<dt>Email</dt><dd>anglo.gilbero@yahoo.com<br>anglo.install.cons@gmail.com</dd>
 </dl></div>
 </section>
 </main>
-<footer>© <span id="yr"></span> Anglo Installations &amp; Construction Corp. All rights reserved.</footer>
-<script src="script.js"></script>
-</body>
-</html>
+<div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="Photo viewer"><button class="lbx" id="lbx" aria-label="Exit full screen" title="Exit full screen (Esc)">&times;</button><button class="lbn l" id="lbprev" aria-label="Previous photo">&#8249;</button><img id="lbimg" alt=""><button class="lbn r" id="lbnext" aria-label="Next photo">&#8250;</button><div class="lbc" id="lbcnt"></div></div>
